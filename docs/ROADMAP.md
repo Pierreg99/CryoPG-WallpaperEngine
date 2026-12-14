@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-VERIFIED = evidence for the specific narrow deliverable, not entire platform. IMPLEMENTED_UNVERIFIED = source/config/docs present, acceptance pending. PARTIAL = limited baseline; OPEN = no deliverable. See [Wave 2 evidence](WAVE2.md). Phase 63/65/71/72/73/75 refer to prior SDK/C++ local tests documented in PR #1, not Rust or browser acceptance.
+VERIFIED = scoped evidence at the pinned revision, not a release approval. IMPLEMENTED_UNVERIFIED = source/config/docs present, tests or acceptance not confirmed. PARTIAL = limited baseline; OPEN = no complete deliverable. Current head regression CI remains pending. See [Wave 3 evidence](WAVE3.md).
 
 | Phase | Area | Deliverable | Status |
 |---:|---|---|---|
@@ -15,18 +15,18 @@ VERIFIED = evidence for the specific narrow deliverable, not entire platform. IM
 | 009 | Foundation | Contribution guide | IMPLEMENTED_UNVERIFIED |
 | 010 | Foundation | Release policy | IMPLEMENTED_UNVERIFIED |
 | 011 | Core | Scene kinds | IMPLEMENTED_UNVERIFIED |
-| 012 | Core | Runtime lifecycle | IMPLEMENTED_UNVERIFIED |
+| 012 | Core | Runtime lifecycle | VERIFIED |
 | 013 | Core | Frame policy | IMPLEMENTED_UNVERIFIED |
 | 014 | Core | Battery policy model | PARTIAL |
 | 015 | Core | Hidden policy model | PARTIAL |
-| 016 | Core | Asset path validation | IMPLEMENTED_UNVERIFIED |
-| 017 | Core | Audio RMS | IMPLEMENTED_UNVERIFIED |
-| 018 | Core | CLI demo | IMPLEMENTED_UNVERIFIED |
+| 016 | Core | Asset path validation | VERIFIED |
+| 017 | Core | Audio RMS | VERIFIED |
+| 018 | Core | CLI demo | VERIFIED |
 | 019 | Core | CLI path validator | IMPLEMENTED_UNVERIFIED |
-| 020 | Core | Core unit tests | IMPLEMENTED_UNVERIFIED |
+| 020 | Core | Core unit tests | VERIFIED |
 | 021 | Graphics | WGSL sample | IMPLEMENTED_UNVERIFIED |
-| 022 | Graphics | WGSL parsing | IMPLEMENTED_UNVERIFIED |
-| 023 | Graphics | WGSL validation | IMPLEMENTED_UNVERIFIED |
+| 022 | Graphics | WGSL parsing | VERIFIED |
+| 023 | Graphics | WGSL validation | VERIFIED |
 | 024 | Graphics | wgpu adapter probe | PARTIAL |
 | 025 | Graphics | Offscreen GPU clear | PARTIAL |
 | 026 | Graphics | Three.js renderer | IMPLEMENTED_UNVERIFIED |
@@ -44,8 +44,8 @@ VERIFIED = evidence for the specific narrow deliverable, not entire platform. IM
 | 038 | Media | Weather integration | OPEN |
 | 039 | Media | Scheduled presets | IMPLEMENTED_UNVERIFIED |
 | 040 | Media | Media export package | OPEN |
-| 041 | Platforms | Windows platform probe | PARTIAL |
-| 042 | Platforms | Linux platform probe | PARTIAL |
+| 041 | Platforms | Windows platform probe | VERIFIED |
+| 042 | Platforms | Linux platform probe | VERIFIED |
 | 043 | Platforms | macOS platform probe | PARTIAL |
 | 044 | Platforms | Android platform probe | PARTIAL |
 | 045 | Platforms | Browser preview | IMPLEMENTED_UNVERIFIED |
@@ -63,7 +63,7 @@ VERIFIED = evidence for the specific narrow deliverable, not entire platform. IM
 | 057 | Studio | Local file chooser | PARTIAL |
 | 058 | Studio | Manifest metadata export | PARTIAL |
 | 059 | Studio | Node editor | PARTIAL |
-| 060 | Studio | Project persistence | PARTIAL |
+| 060 | Studio | Project persistence | IMPLEMENTED_UNVERIFIED |
 | 061 | Ecosystem | Manifest SDK | IMPLEMENTED_UNVERIFIED |
 | 062 | Ecosystem | Manifest validation | IMPLEMENTED_UNVERIFIED |
 | 063 | Ecosystem | Traversal rejection | VERIFIED |
@@ -77,11 +77,11 @@ VERIFIED = evidence for the specific narrow deliverable, not entire platform. IM
 | 071 | Quality | Negative path tests | VERIFIED |
 | 072 | Quality | Invalid FPS tests | VERIFIED |
 | 073 | Quality | Audio edge cases | VERIFIED |
-| 074 | Quality | GPU validation tests | IMPLEMENTED_UNVERIFIED |
+| 074 | Quality | GPU validation tests | VERIFIED |
 | 075 | Quality | C++ smoke test | VERIFIED |
-| 076 | Quality | Frame budget calculation | IMPLEMENTED_UNVERIFIED |
+| 076 | Quality | Frame budget calculation | VERIFIED |
 | 077 | Quality | CSP baseline | PARTIAL |
-| 078 | Quality | Dependency audit | OPEN |
+| 078 | Quality | Dependency audit | PARTIAL |
 | 079 | Quality | Measured GPU performance | OPEN |
 | 080 | Quality | Measured power consumption | OPEN |
 | 081 | Docs | README cockpit | IMPLEMENTED_UNVERIFIED |
@@ -97,10 +97,12 @@ VERIFIED = evidence for the specific narrow deliverable, not entire platform. IM
 | 091 | Release | Rust CI matrix | IMPLEMENTED_UNVERIFIED |
 | 092 | Release | Native C++ CI matrix | IMPLEMENTED_UNVERIFIED |
 | 093 | Release | Studio CI | IMPLEMENTED_UNVERIFIED |
-| 094 | Release | Tauri build check | PARTIAL |
+| 094 | Release | Tauri build check | VERIFIED |
 | 095 | Release | Documentation validation | IMPLEMENTED_UNVERIFIED |
 | 096 | Release | PR review | OPEN |
 | 097 | Release | CI verified | OPEN |
 | 098 | Release | Signed installers | OPEN |
 | 099 | Release | Device acceptance | OPEN |
 | 100 | Release | Release approval | OPEN |
+
+Order: core -> preview -> native adapters -> measured optimization -> signed release. Stop on failing checks; review in small waves.
