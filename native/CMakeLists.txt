@@ -1,0 +1,7 @@
+cmake_minimum_required(VERSION 3.16)
+project(cryo_native LANGUAGES CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+add_executable(native_probe probe.cpp)
+enable_testing()
+add_test(NAME platform_probe COMMAND native_probe)

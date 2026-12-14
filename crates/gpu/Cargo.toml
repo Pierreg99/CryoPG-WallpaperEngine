@@ -1,0 +1,8 @@
+[package]
+name = "cryo-wallpaper-gpu"
+version.workspace = true
+edition.workspace = true
+[dependencies]
+wgpu = "0.19.4"
+pollster = "0.3"
+naga = { version = "0.19", features = ["wgsl-in"] }

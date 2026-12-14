@@ -1,0 +1,4 @@
+[package]
+name = "cryo-wallpaper-core"
+version.workspace = true
+edition.workspace = true
