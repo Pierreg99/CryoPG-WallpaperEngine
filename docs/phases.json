@@ -3,13 +3,13 @@
     "id": 1,
     "area": "Foundation",
     "task": "Pin repository baseline",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 2,
     "area": "Foundation",
     "task": "Create feature branch",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 3,
@@ -231,7 +231,7 @@
     "id": 39,
     "area": "Media",
     "task": "Scheduled presets",
-    "status": "PARTIAL"
+    "status": "IMPLEMENTED_UNVERIFIED"
   },
   {
     "id": 40,
@@ -291,13 +291,13 @@
     "id": 49,
     "area": "Platforms",
     "task": "Android live service",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 50,
     "area": "Platforms",
     "task": "Native live desktop adapters",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 51,
@@ -351,13 +351,13 @@
     "id": 59,
     "area": "Studio",
     "task": "Node editor",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 60,
     "area": "Studio",
     "task": "Project persistence",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 61,
@@ -375,7 +375,7 @@
     "id": 63,
     "area": "Ecosystem",
     "task": "Traversal rejection",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 64,
@@ -387,13 +387,13 @@
     "id": 65,
     "area": "Ecosystem",
     "task": "SDK tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 66,
     "area": "Ecosystem",
     "task": "Timed preset helper",
-    "status": "PARTIAL"
+    "status": "IMPLEMENTED_UNVERIFIED"
   },
   {
     "id": 67,
@@ -405,13 +405,13 @@
     "id": 68,
     "area": "Ecosystem",
     "task": "Plugin sandbox",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 69,
     "area": "Ecosystem",
     "task": "Wallpaper Hub",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 70,
@@ -423,19 +423,19 @@
     "id": 71,
     "area": "Quality",
     "task": "Negative path tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 72,
     "area": "Quality",
     "task": "Invalid FPS tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 73,
     "area": "Quality",
     "task": "Audio edge cases",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 74,
@@ -447,7 +447,7 @@
     "id": 75,
     "area": "Quality",
     "task": "C++ smoke test",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 76,

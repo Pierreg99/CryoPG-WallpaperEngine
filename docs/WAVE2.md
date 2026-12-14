@@ -1,0 +1,8 @@
+# Wave 2 — acceptance record
+Pinned implementation commit: 13087d9d7b9f4046daf5920b3c9f0771c5acc3ef.
+Four locally tested source blobs matched their GitHub SHA exactly: sdk/index.mjs 395dc73ba956d946168321d84209aa6404b49ac6; sdk/project.mjs 1034d46a6747d102e1e44dfa35bd8597d3b4524b; sdk/project.test.mjs 46588d8d01bf6e19d42c7fb8eb227e9b66e69a01; native/x11_live.cpp 75b569ad7db0bf5c9b037c89611686ba1da63f95.
+Node 22.16.0: node --test sdk/project.test.mjs, 6/6 PASS. Graph, rejected arbitrary graph source/oversized graph, project serialization, duplicate displays, local hub rejection of remote entries, battery/hidden policy.
+C++17: c++ -std=c++17 -Wall -Wextra -Werror native/x11_live.cpp -lX11 -pthread, PASS. No flag returned 2, no DISPLAY with explicit flag returned 1; both expected. No real desktop modified or visual performance measured.
+CI: original head returned zero PR workflow runs, no failing logs available. Added branch and manual triggers plus Android/X11 build jobs; no claim of successful CI. Manual dispatch may require workflow on default branch. No Cargo, Gradle or network in local runner; Android APK, Tauri, Rust, browser integration NOT_RUN.
+Scope: graph is linear, fixed operators, max 12 nodes; no arbitrary executable plugins. Catalog is local, not a marketplace. Project settings persist to localStorage, not media. Monitor assignment is metadata only. Android has an explicit system picker and stops frame callbacks on hidden/destroyed; low power interval is a target, not a benchmark.
+Remaining gates: license selection, dependency lockfiles and audit, wgpu/presentation, weather provider, media bundle, desktop integration and device tests, real plugin sandbox, AI backend, benchmarks, review, signed packaging and release approval.
