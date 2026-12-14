@@ -38,7 +38,8 @@ class AuroraService: WallpaperService() {
      canvas.drawRect(0f,0f,canvas.width.toFloat(),canvas.height.toFloat(),paint)
     }
    } catch (_: IllegalArgumentException) { /* surface changed */ }
-   finally { canvas?.let { surfaceHolder.unlockCanvasAndPost(it) } }
+   catch (_: IllegalStateException) { /* surface unavailable */ }
+   finally { canvas?.let { try { surfaceHolder.unlockCanvasAndPost(it) } catch (_: IllegalArgumentException) { } catch (_: IllegalStateException) { } } }
    val lowPower=getSystemService(PowerManager::class.java)?.isPowerSaveMode==true
    if(visible && ready && !destroyed) handler.postDelayed(frame,if(lowPower) 100L else 33L)
   }

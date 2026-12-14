@@ -57,3 +57,8 @@ For a native preview shell, install Tauri 2 prerequisites and run `npm run tauri
 - [Android app](android/app/build.gradle.kts) · [Native adapter notes](native/README.md) · [Project SDK](sdk/project.mjs) · [Evidence](docs/WAVE2.md)
 - Studio: graph preview, time-based presets, local project settings, searchable local Hub, monitor detection. No remote marketplace or plugin execution.
 - Browser battery policy is best-effort; status may be unavailable.
+
+## Wave 3 / Entwicklungswelle 3
+[CI evidence and limitations](docs/WAVE3.md) · [Android and X11](native/README.md) · [Declarative plugin example](sdk/example.plugin.json)
+
+Studio now includes portable project settings, graph reorder, geometry-based monitor discovery, local hub and an offline rule-based preset assistant. No external AI calls or marketplace uploads. Native live desktop support remains experimental.
