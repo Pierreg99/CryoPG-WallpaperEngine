@@ -7,7 +7,7 @@
 <a href="docs/ROADMAP.md"><img alt="Roadmap" src="https://img.shields.io/badge/ROADMAP-100_PHASES-475569?style=for-the-badge"></a>
 </div>
 
-> Experimental foundation, not a released desktop wallpaper replacement. Native live attachment, device validation and signed releases remain open.
+> Experimental foundation, not a released desktop wallpaper replacement. Experimental X11 live and Android WallpaperService source added; Windows/macOS/Wayland live attachment, device validation and signed releases remain open.
 
 | Engine | Studio |
 |---|---|
@@ -39,16 +39,26 @@ For a native preview shell, install Tauri 2 prerequisites and run `npm run tauri
 | 7 | Interactive | Pointer uniform |
 | 8 | Dynamic | Time preset helper only |
 | 9 | Studio | React preview |
-| 10 | Node Editor | Open |
+| 10 | Node Editor | Bounded linear graph and preview |
 | 11 | AI Lab | Open |
 | 12 | Assets | Local file selection + manifest validation |
-| 13 | Hub | Open |
-| 14 | Multi-monitor | Assignment model only |
+| 13 | Hub | Local searchable built-in catalog |
+| 14 | Multi-monitor | Native enumeration + assignment metadata |
 | 15 | Performance | FPS/visibility controls, no measured benchmarks |
 | 16 | SDK | JS manifest API and Rust CLI |
-| 17 | Plugins | Declarative manifest only; execution sandbox open |
+| 17 | Plugins | Allowlisted graph compiler; general execution sandbox open |
 | 18 | Security | Path validation/CSP baseline |
 | 19 | Masterclass | DE/EN starter guides |
 | 20 | Release | CI definitions; results must be verified |
 
 [Architecture](docs/ARCHITECTURE.md) · [Platform matrix](docs/PLATFORMS.md) · [SDK example](sdk/example.wallpaper.json) · [Agents](AGENTS.md) · [Phase ledger](docs/ROADMAP.md) · [Security](SECURITY.md)
+
+## Wave 2 / Erweiterung
+- [Android app](android/app/build.gradle.kts) · [Native adapter notes](native/README.md) · [Project SDK](sdk/project.mjs) · [Evidence](docs/WAVE2.md)
+- Studio: graph preview, time-based presets, local project settings, searchable local Hub, monitor detection. No remote marketplace or plugin execution.
+- Browser battery policy is best-effort; status may be unavailable.
+
+## Wave 3 / Entwicklungswelle 3
+[CI evidence and limitations](docs/WAVE3.md) · [Android and X11](native/README.md) · [Declarative plugin example](sdk/example.plugin.json)
+
+Studio now includes portable project settings, graph reorder, geometry-based monitor discovery, local hub and an offline rule-based preset assistant. No external AI calls or marketplace uploads. Native live desktop support remains experimental.

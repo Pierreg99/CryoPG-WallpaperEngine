@@ -3,13 +3,13 @@
     "id": 1,
     "area": "Foundation",
     "task": "Pin repository baseline",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 2,
     "area": "Foundation",
     "task": "Create feature branch",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 3,
@@ -69,7 +69,8 @@
     "id": 12,
     "area": "Core",
     "task": "Runtime lifecycle",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust lifecycle unit test; new head CI pending."
   },
   {
     "id": 13,
@@ -93,19 +94,22 @@
     "id": 16,
     "area": "Core",
     "task": "Asset path validation",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust paths unit test; new head CI pending."
   },
   {
     "id": 17,
     "area": "Core",
     "task": "Audio RMS",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust audio unit test; new head CI pending."
   },
   {
     "id": 18,
     "area": "Core",
     "task": "CLI demo",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust CLI demo printed ticks=30; new head CI pending."
   },
   {
     "id": 19,
@@ -117,7 +121,8 @@
     "id": 20,
     "area": "Core",
     "task": "Core unit tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust core 4 tests passed; new head CI pending."
   },
   {
     "id": 21,
@@ -129,13 +134,15 @@
     "id": 22,
     "area": "Graphics",
     "task": "WGSL parsing",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Naga shader test; new head CI pending."
   },
   {
     "id": 23,
     "area": "Graphics",
     "task": "WGSL validation",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Naga shader test; new head CI pending."
   },
   {
     "id": 24,
@@ -231,7 +238,7 @@
     "id": 39,
     "area": "Media",
     "task": "Scheduled presets",
-    "status": "PARTIAL"
+    "status": "IMPLEMENTED_UNVERIFIED"
   },
   {
     "id": 40,
@@ -243,13 +250,15 @@
     "id": 41,
     "area": "Platforms",
     "task": "Windows platform probe",
-    "status": "PARTIAL"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Windows native probe and CTest 2/2; new head CI pending."
   },
   {
     "id": 42,
     "area": "Platforms",
     "task": "Linux platform probe",
-    "status": "PARTIAL"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Linux native probe and CTest 2/2; new head CI pending."
   },
   {
     "id": 43,
@@ -291,13 +300,14 @@
     "id": 49,
     "area": "Platforms",
     "task": "Android live service",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "Kotlin service source present; prior SDK tools setup failed before compile; revised setup pending."
   },
   {
     "id": 50,
     "area": "Platforms",
     "task": "Native live desktop adapters",
-    "status": "OPEN"
+    "status": "PARTIAL"
   },
   {
     "id": 51,
@@ -351,13 +361,15 @@
     "id": 59,
     "area": "Studio",
     "task": "Node editor",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "Bounded graph/local catalog/descriptor/monitor metadata foundation; actual platform/UI acceptance or sandbox/marketplace remains partial."
   },
   {
     "id": 60,
     "area": "Studio",
     "task": "Project persistence",
-    "status": "OPEN"
+    "status": "IMPLEMENTED_UNVERIFIED",
+    "evidence": "Project JSON settings import/export and localStorage persistence; six bundle SDK tests passed at 8d54a24; browser integration not run."
   },
   {
     "id": 61,
@@ -375,7 +387,7 @@
     "id": 63,
     "area": "Ecosystem",
     "task": "Traversal rejection",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 64,
@@ -387,73 +399,79 @@
     "id": 65,
     "area": "Ecosystem",
     "task": "SDK tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 66,
     "area": "Ecosystem",
     "task": "Timed preset helper",
-    "status": "PARTIAL"
+    "status": "IMPLEMENTED_UNVERIFIED"
   },
   {
     "id": 67,
     "area": "Ecosystem",
     "task": "Monitor assignment model",
-    "status": "PARTIAL"
+    "status": "PARTIAL",
+    "evidence": "Bounded graph/local catalog/descriptor/monitor metadata foundation; actual platform/UI acceptance or sandbox/marketplace remains partial."
   },
   {
     "id": 68,
     "area": "Ecosystem",
     "task": "Plugin sandbox",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "Bounded graph/local catalog/descriptor/monitor metadata foundation; actual platform/UI acceptance or sandbox/marketplace remains partial."
   },
   {
     "id": 69,
     "area": "Ecosystem",
     "task": "Wallpaper Hub",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "Bounded graph/local catalog/descriptor/monitor metadata foundation; actual platform/UI acceptance or sandbox/marketplace remains partial."
   },
   {
     "id": 70,
     "area": "Ecosystem",
     "task": "AI wallpaper integration",
-    "status": "OPEN"
+    "status": "OPEN",
+    "evidence": "Offline rule-based matching is not a real AI integration; remains OPEN."
   },
   {
     "id": 71,
     "area": "Quality",
     "task": "Negative path tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 72,
     "area": "Quality",
     "task": "Invalid FPS tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 73,
     "area": "Quality",
     "task": "Audio edge cases",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 74,
     "area": "Quality",
     "task": "GPU validation tests",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust GPU crate shader validator unit test; no hardware GPU run; new head CI pending."
   },
   {
     "id": 75,
     "area": "Quality",
     "task": "C++ smoke test",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED"
   },
   {
     "id": 76,
     "area": "Quality",
     "task": "Frame budget calculation",
-    "status": "IMPLEMENTED_UNVERIFIED"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Rust budgets unit test; new head CI pending."
   },
   {
     "id": 77,
@@ -465,7 +483,8 @@
     "id": 78,
     "area": "Quality",
     "task": "Dependency audit",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "npm audit zero vulnerabilities at e06fc156; Rust/Android/native dependency audit and lockfiles remain open."
   },
   {
     "id": 79,
@@ -561,7 +580,8 @@
     "id": 94,
     "area": "Release",
     "task": "Tauri build check",
-    "status": "PARTIAL"
+    "status": "VERIFIED",
+    "evidence": "Historical CI 49397376349 at e06fc156: Linux Tauri debug build passed; new head CI pending."
   },
   {
     "id": 95,

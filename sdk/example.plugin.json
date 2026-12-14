@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "id": "cryo.pointer-invert",
+  "name": "Pointer Invert",
+  "graph": [
+    {
+      "type": "pointer"
+    },
+    {
+      "type": "invert"
+    }
+  ]
+}
