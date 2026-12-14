@@ -1,0 +1,7 @@
+{
+  "id": "cryo.aurora",
+  "name": "Aurora",
+  "kind": "shader",
+  "entry": "assets/shaders/aurora.wgsl",
+  "fps": 30
+}
