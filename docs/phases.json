@@ -1,0 +1,602 @@
+[
+  {
+    "id": 1,
+    "area": "Foundation",
+    "task": "Pin repository baseline",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 2,
+    "area": "Foundation",
+    "task": "Create feature branch",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 3,
+    "area": "Foundation",
+    "task": "Rust workspace",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 4,
+    "area": "Foundation",
+    "task": "Ignore build artifacts",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 5,
+    "area": "Foundation",
+    "task": "Version convention",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 6,
+    "area": "Foundation",
+    "task": "Architecture decision",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 7,
+    "area": "Foundation",
+    "task": "License decision",
+    "status": "OPEN"
+  },
+  {
+    "id": 8,
+    "area": "Foundation",
+    "task": "Dependency lockfiles",
+    "status": "OPEN"
+  },
+  {
+    "id": 9,
+    "area": "Foundation",
+    "task": "Contribution guide",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 10,
+    "area": "Foundation",
+    "task": "Release policy",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 11,
+    "area": "Core",
+    "task": "Scene kinds",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 12,
+    "area": "Core",
+    "task": "Runtime lifecycle",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 13,
+    "area": "Core",
+    "task": "Frame policy",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 14,
+    "area": "Core",
+    "task": "Battery policy model",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 15,
+    "area": "Core",
+    "task": "Hidden policy model",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 16,
+    "area": "Core",
+    "task": "Asset path validation",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 17,
+    "area": "Core",
+    "task": "Audio RMS",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 18,
+    "area": "Core",
+    "task": "CLI demo",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 19,
+    "area": "Core",
+    "task": "CLI path validator",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 20,
+    "area": "Core",
+    "task": "Core unit tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 21,
+    "area": "Graphics",
+    "task": "WGSL sample",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 22,
+    "area": "Graphics",
+    "task": "WGSL parsing",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 23,
+    "area": "Graphics",
+    "task": "WGSL validation",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 24,
+    "area": "Graphics",
+    "task": "wgpu adapter probe",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 25,
+    "area": "Graphics",
+    "task": "Offscreen GPU clear",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 26,
+    "area": "Graphics",
+    "task": "Three.js renderer",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 27,
+    "area": "Graphics",
+    "task": "3D torus demo",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 28,
+    "area": "Graphics",
+    "task": "Aurora effect",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 29,
+    "area": "Graphics",
+    "task": "Grid effect",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 30,
+    "area": "Graphics",
+    "task": "Native shader presentation",
+    "status": "OPEN"
+  },
+  {
+    "id": 31,
+    "area": "Media",
+    "task": "Image preview",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 32,
+    "area": "Media",
+    "task": "Video preview",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 33,
+    "area": "Media",
+    "task": "Local audio playback",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 34,
+    "area": "Media",
+    "task": "Audio reactive effect",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 35,
+    "area": "Media",
+    "task": "Manual play/pause",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 36,
+    "area": "Media",
+    "task": "Speed setting",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 37,
+    "area": "Media",
+    "task": "Pointer uniform",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 38,
+    "area": "Media",
+    "task": "Weather integration",
+    "status": "OPEN"
+  },
+  {
+    "id": 39,
+    "area": "Media",
+    "task": "Scheduled presets",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 40,
+    "area": "Media",
+    "task": "Media export package",
+    "status": "OPEN"
+  },
+  {
+    "id": 41,
+    "area": "Platforms",
+    "task": "Windows platform probe",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 42,
+    "area": "Platforms",
+    "task": "Linux platform probe",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 43,
+    "area": "Platforms",
+    "task": "macOS platform probe",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 44,
+    "area": "Platforms",
+    "task": "Android platform probe",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 45,
+    "area": "Platforms",
+    "task": "Browser preview",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 46,
+    "area": "Platforms",
+    "task": "Tauri shell",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 47,
+    "area": "Platforms",
+    "task": "Windows static adapter",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 48,
+    "area": "Platforms",
+    "task": "GNOME static adapter",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 49,
+    "area": "Platforms",
+    "task": "Android live service",
+    "status": "OPEN"
+  },
+  {
+    "id": 50,
+    "area": "Platforms",
+    "task": "Native live desktop adapters",
+    "status": "OPEN"
+  },
+  {
+    "id": 51,
+    "area": "Studio",
+    "task": "Responsive layout",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 52,
+    "area": "Studio",
+    "task": "Preset library",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 53,
+    "area": "Studio",
+    "task": "Shader input",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 54,
+    "area": "Studio",
+    "task": "Shader error reporting",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 55,
+    "area": "Studio",
+    "task": "FPS slider",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 56,
+    "area": "Studio",
+    "task": "Pause on hidden",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 57,
+    "area": "Studio",
+    "task": "Local file chooser",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 58,
+    "area": "Studio",
+    "task": "Manifest metadata export",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 59,
+    "area": "Studio",
+    "task": "Node editor",
+    "status": "OPEN"
+  },
+  {
+    "id": 60,
+    "area": "Studio",
+    "task": "Project persistence",
+    "status": "OPEN"
+  },
+  {
+    "id": 61,
+    "area": "Ecosystem",
+    "task": "Manifest SDK",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 62,
+    "area": "Ecosystem",
+    "task": "Manifest validation",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 63,
+    "area": "Ecosystem",
+    "task": "Traversal rejection",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 64,
+    "area": "Ecosystem",
+    "task": "Example manifest",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 65,
+    "area": "Ecosystem",
+    "task": "SDK tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 66,
+    "area": "Ecosystem",
+    "task": "Timed preset helper",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 67,
+    "area": "Ecosystem",
+    "task": "Monitor assignment model",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 68,
+    "area": "Ecosystem",
+    "task": "Plugin sandbox",
+    "status": "OPEN"
+  },
+  {
+    "id": 69,
+    "area": "Ecosystem",
+    "task": "Wallpaper Hub",
+    "status": "OPEN"
+  },
+  {
+    "id": 70,
+    "area": "Ecosystem",
+    "task": "AI wallpaper integration",
+    "status": "OPEN"
+  },
+  {
+    "id": 71,
+    "area": "Quality",
+    "task": "Negative path tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 72,
+    "area": "Quality",
+    "task": "Invalid FPS tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 73,
+    "area": "Quality",
+    "task": "Audio edge cases",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 74,
+    "area": "Quality",
+    "task": "GPU validation tests",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 75,
+    "area": "Quality",
+    "task": "C++ smoke test",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 76,
+    "area": "Quality",
+    "task": "Frame budget calculation",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 77,
+    "area": "Quality",
+    "task": "CSP baseline",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 78,
+    "area": "Quality",
+    "task": "Dependency audit",
+    "status": "OPEN"
+  },
+  {
+    "id": 79,
+    "area": "Quality",
+    "task": "Measured GPU performance",
+    "status": "OPEN"
+  },
+  {
+    "id": 80,
+    "area": "Quality",
+    "task": "Measured power consumption",
+    "status": "OPEN"
+  },
+  {
+    "id": 81,
+    "area": "Docs",
+    "task": "README cockpit",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 82,
+    "area": "Docs",
+    "task": "SVG brand icon",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 83,
+    "area": "Docs",
+    "task": "SVG engine icon",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 84,
+    "area": "Docs",
+    "task": "SVG studio icon",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 85,
+    "area": "Docs",
+    "task": "German masterclass",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 86,
+    "area": "Docs",
+    "task": "English masterclass",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 87,
+    "area": "Docs",
+    "task": "Agent profiles",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 88,
+    "area": "Docs",
+    "task": "Platform matrix",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 89,
+    "area": "Docs",
+    "task": "100-phase ledger",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 90,
+    "area": "Docs",
+    "task": "Security reporting",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 91,
+    "area": "Release",
+    "task": "Rust CI matrix",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 92,
+    "area": "Release",
+    "task": "Native C++ CI matrix",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 93,
+    "area": "Release",
+    "task": "Studio CI",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 94,
+    "area": "Release",
+    "task": "Tauri build check",
+    "status": "PARTIAL"
+  },
+  {
+    "id": 95,
+    "area": "Release",
+    "task": "Documentation validation",
+    "status": "IMPLEMENTED_UNVERIFIED"
+  },
+  {
+    "id": 96,
+    "area": "Release",
+    "task": "PR review",
+    "status": "OPEN"
+  },
+  {
+    "id": 97,
+    "area": "Release",
+    "task": "CI verified",
+    "status": "OPEN"
+  },
+  {
+    "id": 98,
+    "area": "Release",
+    "task": "Signed installers",
+    "status": "OPEN"
+  },
+  {
+    "id": 99,
+    "area": "Release",
+    "task": "Device acceptance",
+    "status": "OPEN"
+  },
+  {
+    "id": 100,
+    "area": "Release",
+    "task": "Release approval",
+    "status": "OPEN"
+  }
+]
