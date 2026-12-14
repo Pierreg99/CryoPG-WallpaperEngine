@@ -1,0 +1,2 @@
+# Native adapters
+Windows static BMP and GNOME static helper remain explicit commands. X11 experimental desktop-type live window: configure CMake with -DCRYO_X11=ON, then run cryo_x11_live --preview-desktop. Stop with Ctrl+C. A compliant WM may place it below icons; other WMs may display a normal or covering window. No root pixmap changes, no persistence, no Wayland support. Requires a real X11 session for visual acceptance. Android is a separate Kotlin WallpaperService, installed manually and selected in the system picker.

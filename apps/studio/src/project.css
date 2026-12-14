@@ -1,0 +1,1 @@
+.project-panel{margin-top:16px}.nodes,.hub{display:flex;gap:12px;flex-wrap:wrap;margin:12px 0}.node{display:grid;gap:8px;min-width:130px;padding:12px;border:1px solid #57678a;border-radius:10px;background:#1a2037}.node select,.project-panel select{background:#0b1020;color:#e2e8f0;padding:5px}.project-panel label{margin:8px 0}
