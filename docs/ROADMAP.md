@@ -1,6 +1,6 @@
 # 100-phase delivery ledger
 
-VERIFIED = scoped evidence at the pinned revision, not a release approval. IMPLEMENTED_UNVERIFIED = source/config/docs present, tests or acceptance not confirmed. PARTIAL = limited baseline; OPEN = no complete deliverable. Current head regression CI remains pending. See [Wave 3 evidence](WAVE3.md).
+VERIFIED = scoped historical evidence, not release approval. Wave 04 regression pending. See [Wave 04](WAVE4.md).
 
 | Phase | Area | Deliverable | Status |
 |---:|---|---|---|
@@ -43,10 +43,10 @@ VERIFIED = scoped evidence at the pinned revision, not a release approval. IMPLE
 | 037 | Media | Pointer uniform | PARTIAL |
 | 038 | Media | Weather integration | OPEN |
 | 039 | Media | Scheduled presets | IMPLEMENTED_UNVERIFIED |
-| 040 | Media | Media export package | OPEN |
+| 040 | Media | Media export package | PARTIAL |
 | 041 | Platforms | Windows platform probe | VERIFIED |
 | 042 | Platforms | Linux platform probe | VERIFIED |
-| 043 | Platforms | macOS platform probe | PARTIAL |
+| 043 | Platforms | macOS platform probe | VERIFIED |
 | 044 | Platforms | Android platform probe | PARTIAL |
 | 045 | Platforms | Browser preview | IMPLEMENTED_UNVERIFIED |
 | 046 | Platforms | Tauri shell | PARTIAL |
@@ -100,9 +100,7 @@ VERIFIED = scoped evidence at the pinned revision, not a release approval. IMPLE
 | 094 | Release | Tauri build check | VERIFIED |
 | 095 | Release | Documentation validation | IMPLEMENTED_UNVERIFIED |
 | 096 | Release | PR review | OPEN |
-| 097 | Release | CI verified | OPEN |
+| 097 | Release | CI verified | VERIFIED |
 | 098 | Release | Signed installers | OPEN |
 | 099 | Release | Device acceptance | OPEN |
 | 100 | Release | Release approval | OPEN |
-
-Order: core -> preview -> native adapters -> measured optimization -> signed release. Stop on failing checks; review in small waves.

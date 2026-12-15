@@ -62,3 +62,6 @@ For a native preview shell, install Tauri 2 prerequisites and run `npm run tauri
 [CI evidence and limitations](docs/WAVE3.md) · [Android and X11](native/README.md) · [Declarative plugin example](sdk/example.plugin.json)
 
 Studio now includes portable project settings, graph reorder, geometry-based monitor discovery, local hub and an offline rule-based preset assistant. No external AI calls or marketplace uploads. Native live desktop support remains experimental.
+
+## Wave 04
+[Media package CLI, platform diagnostics and release evidence](docs/WAVE4.md). Debug APK available via historical CI; not a production signed release.

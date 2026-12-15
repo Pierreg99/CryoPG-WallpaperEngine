@@ -84,10 +84,19 @@ jobs:
       - name: Install required Android SDK packages
         run: sdkmanager "platforms;android-35" "build-tools;35.0.0"
       - run: gradle -p android :app:assembleDebug :app:lintDebug
+      - name: Hash and verify debug APK signature
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd android/app/build/outputs/apk/debug
+          sha256sum *.apk > SHA256SUMS
+          for apk in *.apk; do "$ANDROID_HOME/build-tools/35.0.0/apksigner" verify --verbose "$apk"; done
       - uses: actions/upload-artifact@v4
         with:
           name: cryo-android-debug
-          path: android/app/build/outputs/apk/debug/*.apk
+          path: |
+            android/app/build/outputs/apk/debug/*.apk
+            android/app/build/outputs/apk/debug/SHA256SUMS
   x11:
     runs-on: ubuntu-latest
     steps:
@@ -101,3 +110,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 scripts/check_ledger.py
+      - run: python3 -m unittest discover -s tools -p 'test_*.py'
+      - run: python3 -m unittest discover -s native -p 'test_*.py'

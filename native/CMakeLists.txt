@@ -19,3 +19,8 @@ if(CRYO_X11 AND UNIX AND NOT APPLE)
  add_test(NAME x11_requires_explicit_flag COMMAND cryo_x11_live)
  set_tests_properties(x11_requires_explicit_flag PROPERTIES WILL_FAIL TRUE)
 endif()
+
+if(WIN32)
+ add_executable(cryo_windows_monitors windows_monitors.cpp)
+ target_link_libraries(cryo_windows_monitors PRIVATE user32)
+endif()

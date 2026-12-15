@@ -244,7 +244,8 @@
     "id": 40,
     "area": "Media",
     "task": "Media export package",
-    "status": "OPEN"
+    "status": "PARTIAL",
+    "evidence": "Bounded ZIP package CLI and tests added; Studio integration and media decode verification pending."
   },
   {
     "id": 41,
@@ -264,7 +265,8 @@
     "id": 43,
     "area": "Platforms",
     "task": "macOS platform probe",
-    "status": "PARTIAL"
+    "status": "VERIFIED",
+    "evidence": "Historical PR CI 49406691579 all 11 jobs passed, including macOS native; Wave 04 regression pending."
   },
   {
     "id": 44,
@@ -301,7 +303,7 @@
     "area": "Platforms",
     "task": "Android live service",
     "status": "PARTIAL",
-    "evidence": "Kotlin service source present; prior SDK tools setup failed before compile; revised setup pending."
+    "evidence": "Android debug APK and lint succeeded; physical/emulator live wallpaper lifecycle NOT_RUN."
   },
   {
     "id": 50,
@@ -412,7 +414,7 @@
     "area": "Ecosystem",
     "task": "Monitor assignment model",
     "status": "PARTIAL",
-    "evidence": "Bounded graph/local catalog/descriptor/monitor metadata foundation; actual platform/UI acceptance or sandbox/marketplace remains partial."
+    "evidence": "Windows native enumeration source and previous Tauri geometry metadata; native per-monitor apply NOT_RUN."
   },
   {
     "id": 68,
@@ -599,13 +601,15 @@
     "id": 97,
     "area": "Release",
     "task": "CI verified",
-    "status": "OPEN"
+    "status": "VERIFIED",
+    "evidence": "Historical PR CI 49406691579 all 11 jobs passed, including macOS native; Wave 04 regression pending."
   },
   {
     "id": 98,
     "area": "Release",
     "task": "Signed installers",
-    "status": "OPEN"
+    "status": "OPEN",
+    "evidence": "Debug APK artifact verified present; new CI adds APK SHA and debug signature check; production signing remains OPEN."
   },
   {
     "id": 99,
