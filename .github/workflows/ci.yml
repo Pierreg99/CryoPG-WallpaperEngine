@@ -105,6 +105,16 @@ jobs:
       - run: cmake -S native -B build -DCRYO_X11=ON
       - run: cmake --build build
       - run: ctest --test-dir build --output-on-failure
+  gpu-readback:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      WGPU_BACKEND: vulkan
+      XDG_RUNTIME_DIR: /tmp
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y mesa-vulkan-drivers
+      - run: cargo run -p cryo-wallpaper-gpu --bin readback
   docs:
     runs-on: ubuntu-latest
     steps:
